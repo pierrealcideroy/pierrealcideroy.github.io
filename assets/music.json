@@ -1,6 +1,12 @@
 {
- "updated": "2026-11-26T16:50:44.508Z",
+ "updated": "2026-11-28T23:39:26.760Z",
  "albums": [
+  {
+   "name": "Drukqs",
+   "artist": "Aphex Twin",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/75/2f/98752fcb-0c8f-1e6e-cca3-2553ac9d46ab/0801061009236.png/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/drukqs/282559693"
+  },
   {
    "name": "Juggling Moves (Beginner) - Single",
    "artist": "TTNG",
@@ -30,12 +36,6 @@
    "artist": "Hail the Sun",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/f6/af/3b/f6af3bd0-2ee9-deed-7f0e-5354afc59a62/845121049800.jpg/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/elephantitis-ep/541663916"
-  },
-  {
-   "name": "Selah",
-   "artist": "Jesus Molina",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/30/70/d53070a8-9ad6-2631-ff88-26efaa4d1add/789557950340.png/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/selah/1859544099"
   }
  ]
 }

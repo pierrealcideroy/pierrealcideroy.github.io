@@ -1,12 +1,6 @@
 {
- "updated": "2026-11-29T17:46:15.241Z",
+ "updated": "2026-11-30T22:30:01.169Z",
  "albums": [
-  {
-   "name": "Juggling Moves (Beginner) - Single",
-   "artist": "TTNG",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/a0/a5/3ca0a591-2f47-a920-94b5-82669f4cacc2/859743772152_cover.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/juggling-moves-beginner-single/6799489752"
-  },
   {
    "name": "Drukqs",
    "artist": "Aphex Twin",
@@ -14,10 +8,22 @@
    "url": "https://music.apple.com/be/album/drukqs/282559693"
   },
   {
+   "name": "Ocean - Single",
+   "artist": "Moses Yoofee Trio",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/e1/b1/38e1b1ee-f0f5-b12f-4301-26de506c293a/4066004988320_3000.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/ocean-single/6787110669"
+  },
+  {
    "name": "Animals Acoustic",
    "artist": "TTNG",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/c7/fc/3dc7fc97-c265-d49b-a673-7487634cd6e0/114100.jpg/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/animals-acoustic/1808576743"
+  },
+  {
+   "name": "Juggling Moves (Beginner) - Single",
+   "artist": "TTNG",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/a0/a5/3ca0a591-2f47-a920-94b5-82669f4cacc2/859743772152_cover.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/juggling-moves-beginner-single/6799489752"
   },
   {
    "name": "Destination Rachmaninov: Departure",
@@ -30,12 +36,6 @@
    "artist": "Hail the Sun",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/b9/f4/e2b9f40a-8fbf-2a33-efda-16254c2015cf/199538487046.jpg/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/cut-turn-fade-back/1833290045"
-  },
-  {
-   "name": "Elephantitis - EP",
-   "artist": "Hail the Sun",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/f6/af/3b/f6af3bd0-2ee9-deed-7f0e-5354afc59a62/845121049800.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/elephantitis-ep/541663916"
   }
  ]
 }

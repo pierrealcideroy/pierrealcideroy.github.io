@@ -1,12 +1,6 @@
 {
- "updated": "2026-11-30T22:30:01.169Z",
+ "updated": "2026-12-01T16:00:08.696Z",
  "albums": [
-  {
-   "name": "Drukqs",
-   "artist": "Aphex Twin",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/75/2f/98752fcb-0c8f-1e6e-cca3-2553ac9d46ab/0801061009236.png/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/drukqs/282559693"
-  },
   {
    "name": "Ocean - Single",
    "artist": "Moses Yoofee Trio",
@@ -24,6 +18,12 @@
    "artist": "TTNG",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/a0/a5/3ca0a591-2f47-a920-94b5-82669f4cacc2/859743772152_cover.jpg/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/juggling-moves-beginner-single/6799489752"
+  },
+  {
+   "name": "Drukqs",
+   "artist": "Aphex Twin",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/75/2f/98752fcb-0c8f-1e6e-cca3-2553ac9d46ab/0801061009236.png/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/drukqs/282559693"
   },
   {
    "name": "Destination Rachmaninov: Departure",

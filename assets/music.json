@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-02T15:05:55.823Z",
+ "updated": "2026-12-04T09:40:11.404Z",
  "albums": [
-  {
-   "name": "Moonwalker",
-   "artist": "Noah Fürbringer",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/49/fd/56/49fd56c2-a8ae-afb8-8044-f4f0f51c4fba/0880655702739.png/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/moonwalker/1634202739"
-  },
   {
    "name": "The Chicago Experiment: Revisited",
    "artist": "Greg Spero",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e3/36/0f/e3360fe6-3562-18bc-7faa-26629278dd1a/197077674613_cover.jpg/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/the-chicago-experiment-revisited/1658432174"
+  },
+  {
+   "name": "Moonwalker",
+   "artist": "Noah Fürbringer",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/49/fd/56/49fd56c2-a8ae-afb8-8044-f4f0f51c4fba/0880655702739.png/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/moonwalker/1634202739"
   },
   {
    "name": "Ocean - Single",

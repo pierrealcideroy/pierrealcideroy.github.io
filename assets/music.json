@@ -1,17 +1,29 @@
 {
- "updated": "2026-12-07T13:15:54.910Z",
+ "updated": "2026-12-08T04:21:40.245Z",
  "albums": [
-  {
-   "name": "Potro De Rabia Y Miel (Remastered 2005)",
-   "artist": "Camarón de la Isla",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/90/f3/0a/90f30ada-efd6-2901-9438-6bcadd1728e1/00602498716496.rgb.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/potro-de-rabia-y-miel-remastered-2005/1443749648"
-  },
   {
    "name": "Ts Ain't Tuff Bro - Single",
    "artist": "KCK Mixes",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/77/41/f3774175-b4fa-326e-533f-52045935f3df/859743538758_cover.jpg/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/ts-aint-tuff-bro-single/6798205201"
+  },
+  {
+   "name": "At Carnegie Hall! (Expanded Edition) [Live]",
+   "artist": "Flatt & Scruggs",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/fd/ca/d8/fdcad8d7-59fe-71e7-6998-fc18fe7e1890/886444284844.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/at-carnegie-hall-expanded-edition-live/735728146"
+  },
+  {
+   "name": "Foggy Mountain Jamboree (Expanded Edition) [Bonus Tracks]",
+   "artist": "Flatt & Scruggs",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/ee/07/04/mzi.jtmqypef.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/foggy-mountain-jamboree-expanded-edition-bonus-tracks/193659795"
+  },
+  {
+   "name": "Potro De Rabia Y Miel (Remastered 2005)",
+   "artist": "Camarón de la Isla",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/90/f3/0a/90f30ada-efd6-2901-9438-6bcadd1728e1/00602498716496.rgb.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/potro-de-rabia-y-miel-remastered-2005/1443749648"
   },
   {
    "name": "Introspection",
@@ -24,18 +36,6 @@
    "artist": "Noah Fürbringer",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/49/fd/56/49fd56c2-a8ae-afb8-8044-f4f0f51c4fba/0880655702739.png/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/moonwalker/1634202739"
-  },
-  {
-   "name": "John Tavener: Eternity's Sunrise",
-   "artist": "Academy of Ancient Music, Paul Goodwin & Andrew Manze",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/42/58/b0/4258b03c-65ad-5063-9574-79d90cba5a5a/0093046723125.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/john-tavener-eternitys-sunrise/661184169"
-  },
-  {
-   "name": "The Chicago Experiment: Revisited",
-   "artist": "Greg Spero",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e3/36/0f/e3360fe6-3562-18bc-7faa-26629278dd1a/197077674613_cover.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/the-chicago-experiment-revisited/1658432174"
   }
  ]
 }

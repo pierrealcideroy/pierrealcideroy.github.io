@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-08T04:21:40.245Z",
+ "updated": "2026-12-09T20:51:52.743Z",
  "albums": [
+  {
+   "name": "Juggling Moves (Beginner) - Single",
+   "artist": "TTNG",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/a0/a5/3ca0a591-2f47-a920-94b5-82669f4cacc2/859743772152_cover.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/juggling-moves-beginner-single/6799489752"
+  },
   {
    "name": "Ts Ain't Tuff Bro - Single",
    "artist": "KCK Mixes",
@@ -30,12 +36,6 @@
    "artist": "Luiz Bonfa",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/08/e9/66/08e966ec-6054-3d97-5900-9ecc3947d8d7/886445891133.jpg/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/introspection/1446246191"
-  },
-  {
-   "name": "Moonwalker",
-   "artist": "Noah Fürbringer",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/49/fd/56/49fd56c2-a8ae-afb8-8044-f4f0f51c4fba/0880655702739.png/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/moonwalker/1634202739"
   }
  ]
 }

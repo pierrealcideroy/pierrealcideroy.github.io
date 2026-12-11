@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-09T20:51:52.743Z",
+ "updated": "2026-12-11T23:23:59.130Z",
  "albums": [
   {
-   "name": "Juggling Moves (Beginner) - Single",
-   "artist": "TTNG",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/a0/a5/3ca0a591-2f47-a920-94b5-82669f4cacc2/859743772152_cover.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/juggling-moves-beginner-single/6799489752"
+   "name": "Piano biguines",
+   "artist": "Alain Jean-Marie",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/12/d3/ef/12d3ef00-0be7-5fe0-6580-ecafc271e392/cover.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/piano-biguines/515264441"
+  },
+  {
+   "name": "Drukqs",
+   "artist": "Aphex Twin",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/75/2f/98752fcb-0c8f-1e6e-cca3-2553ac9d46ab/0801061009236.png/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/drukqs/282559693"
+  },
+  {
+   "name": "Ascension",
+   "artist": "Mirar",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/b6/1c/3ab61c4f-2758-c4e3-ddde-3dab977ccdc6/859799947290_cover.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/ascension/1788851942"
   },
   {
    "name": "Ts Ain't Tuff Bro - Single",
@@ -14,28 +26,16 @@
    "url": "https://music.apple.com/be/album/ts-aint-tuff-bro-single/6798205201"
   },
   {
+   "name": "Juggling Moves (Beginner) - Single",
+   "artist": "TTNG",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/a0/a5/3ca0a591-2f47-a920-94b5-82669f4cacc2/859743772152_cover.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/juggling-moves-beginner-single/6799489752"
+  },
+  {
    "name": "At Carnegie Hall! (Expanded Edition) [Live]",
    "artist": "Flatt & Scruggs",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/fd/ca/d8/fdcad8d7-59fe-71e7-6998-fc18fe7e1890/886444284844.jpg/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/at-carnegie-hall-expanded-edition-live/735728146"
-  },
-  {
-   "name": "Foggy Mountain Jamboree (Expanded Edition) [Bonus Tracks]",
-   "artist": "Flatt & Scruggs",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/ee/07/04/mzi.jtmqypef.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/foggy-mountain-jamboree-expanded-edition-bonus-tracks/193659795"
-  },
-  {
-   "name": "Potro De Rabia Y Miel (Remastered 2005)",
-   "artist": "Camarón de la Isla",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/90/f3/0a/90f30ada-efd6-2901-9438-6bcadd1728e1/00602498716496.rgb.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/potro-de-rabia-y-miel-remastered-2005/1443749648"
-  },
-  {
-   "name": "Introspection",
-   "artist": "Luiz Bonfa",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/08/e9/66/08e966ec-6054-3d97-5900-9ecc3947d8d7/886445891133.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/introspection/1446246191"
   }
  ]
 }

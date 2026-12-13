@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-11T23:23:59.130Z",
+ "updated": "2026-12-13T05:56:50.091Z",
  "albums": [
+  {
+   "name": "Juggling Moves (Beginner) - Single",
+   "artist": "TTNG",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/a0/a5/3ca0a591-2f47-a920-94b5-82669f4cacc2/859743772152_cover.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/juggling-moves-beginner-single/6799489752"
+  },
   {
    "name": "Piano biguines",
    "artist": "Alain Jean-Marie",
@@ -24,12 +30,6 @@
    "artist": "KCK Mixes",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/77/41/f3774175-b4fa-326e-533f-52045935f3df/859743538758_cover.jpg/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/ts-aint-tuff-bro-single/6798205201"
-  },
-  {
-   "name": "Juggling Moves (Beginner) - Single",
-   "artist": "TTNG",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/a0/a5/3ca0a591-2f47-a920-94b5-82669f4cacc2/859743772152_cover.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/juggling-moves-beginner-single/6799489752"
   },
   {
    "name": "At Carnegie Hall! (Expanded Edition) [Live]",

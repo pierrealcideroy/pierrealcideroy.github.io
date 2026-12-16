@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-16T05:55:15.490Z",
+ "updated": "2026-12-16T17:10:26.521Z",
  "albums": [
+  {
+   "name": "Midnight Marauders",
+   "artist": "A Tribe Called Quest",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d1/90/11/d1901153-4595-7f2f-12d2-661be9eef883/012414149022.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/midnight-marauders/265670545"
+  },
   {
    "name": "The Essential",
    "artist": "Return to Forever",
@@ -30,12 +36,6 @@
    "artist": "Chick Corea",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/81/f4/2f/81f42fd2-f41a-23d1-4d79-ffcbf028372a/00888072346390.rgb.jpg/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/the-vigil/1443178868"
-  },
-  {
-   "name": "Animals",
-   "artist": "TTNG",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/69/fc/3c69fc11-5ce2-2465-93d5-8bda0325067e/859704622656_cover.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/animals/397138659"
   }
  ]
 }

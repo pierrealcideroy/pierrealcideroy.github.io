@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-15T11:59:29.885Z",
+ "updated": "2026-12-16T05:55:15.490Z",
  "albums": [
   {
-   "name": "The Vigil",
-   "artist": "Chick Corea",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/81/f4/2f/81f42fd2-f41a-23d1-4d79-ffcbf028372a/00888072346390.rgb.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/the-vigil/1443178868"
+   "name": "The Essential",
+   "artist": "Return to Forever",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/c9/58/0d/c9580dc5-3594-8353-c44b-aac4380c0c45/886444395557.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/the-essential/867463877"
+  },
+  {
+   "name": "Romantic Warrior",
+   "artist": "Return to Forever",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/93/7f/ae/mzi.yfrylqvk.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/romantic-warrior/168375057"
+  },
+  {
+   "name": "Texas Flood",
+   "artist": "Stevie Ray Vaughan & Double Trouble",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/27/50/02/27500228-f8e4-8c5c-bb1c-8bfbec68a5fb/886443827141.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/texas-flood/930561264"
   },
   {
    "name": "Solo Live",
@@ -14,28 +26,16 @@
    "url": "https://music.apple.com/be/album/solo-live/1434577194"
   },
   {
+   "name": "The Vigil",
+   "artist": "Chick Corea",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/81/f4/2f/81f42fd2-f41a-23d1-4d79-ffcbf028372a/00888072346390.rgb.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/the-vigil/1443178868"
+  },
+  {
    "name": "Animals",
    "artist": "TTNG",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/69/fc/3c69fc11-5ce2-2465-93d5-8bda0325067e/859704622656_cover.jpg/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/animals/397138659"
-  },
-  {
-   "name": "Juggling Moves (Beginner) - Single",
-   "artist": "TTNG",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/a0/a5/3ca0a591-2f47-a920-94b5-82669f4cacc2/859743772152_cover.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/juggling-moves-beginner-single/6799489752"
-  },
-  {
-   "name": "Foggy Mountain Jamboree (Expanded Edition) [Bonus Tracks]",
-   "artist": "Flatt & Scruggs",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/ee/07/04/mzi.jtmqypef.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/foggy-mountain-jamboree-expanded-edition-bonus-tracks/193659795"
-  },
-  {
-   "name": "Piano biguines",
-   "artist": "Alain Jean-Marie",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/12/d3/ef/12d3ef00-0be7-5fe0-6580-ecafc271e392/cover.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/piano-biguines/515264441"
   }
  ]
 }

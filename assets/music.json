@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-16T17:10:26.521Z",
+ "updated": "2026-12-17T12:57:39.157Z",
  "albums": [
-  {
-   "name": "Midnight Marauders",
-   "artist": "A Tribe Called Quest",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d1/90/11/d1901153-4595-7f2f-12d2-661be9eef883/012414149022.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/midnight-marauders/265670545"
-  },
   {
    "name": "The Essential",
    "artist": "Return to Forever",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/c9/58/0d/c9580dc5-3594-8353-c44b-aac4380c0c45/886444395557.jpg/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/the-essential/867463877"
+  },
+  {
+   "name": "Midnight Marauders",
+   "artist": "A Tribe Called Quest",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d1/90/11/d1901153-4595-7f2f-12d2-661be9eef883/012414149022.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/midnight-marauders/265670545"
   },
   {
    "name": "Romantic Warrior",

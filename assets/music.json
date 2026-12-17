@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-17T12:57:39.157Z",
+ "updated": "2026-12-17T19:43:41.843Z",
  "albums": [
+  {
+   "name": "13.0.0.0.0",
+   "artist": "TTNG",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/37/40/af37406a-651b-31bc-2298-a30eece74756/114031.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/13-0-0-0-0/1808566516"
+  },
+  {
+   "name": "The Essential Weather Report",
+   "artist": "Weather Report",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/93/c3/a7/93c3a764-4928-56d8-0d36-c39433ced388/886444167802.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/the-essential-weather-report/690403850"
+  },
   {
    "name": "The Essential",
    "artist": "Return to Forever",
@@ -24,18 +36,6 @@
    "artist": "Stevie Ray Vaughan & Double Trouble",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/27/50/02/27500228-f8e4-8c5c-bb1c-8bfbec68a5fb/886443827141.jpg/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/texas-flood/930561264"
-  },
-  {
-   "name": "Solo Live",
-   "artist": "Michel Petrucciani",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/35/12/f6/3512f6b4-b1c8-35e3-eab0-1df0b33af908/0886443544543.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/solo-live/1434577194"
-  },
-  {
-   "name": "The Vigil",
-   "artist": "Chick Corea",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/81/f4/2f/81f42fd2-f41a-23d1-4d79-ffcbf028372a/00888072346390.rgb.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/the-vigil/1443178868"
   }
  ]
 }

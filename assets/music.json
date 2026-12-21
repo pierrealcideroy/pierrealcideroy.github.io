@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-18T21:56:17.698Z",
+ "updated": "2026-12-21T15:08:21.109Z",
  "albums": [
   {
    "name": "Mémoires d'une femme",
    "artist": "Myriam Barbaux-Cohen",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/77/9a/1e/779a1ef2-a1c6-2ad2-3efc-747b5438ea5e/4260052383490.jpg/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/m%C3%A9moires-dune-femme/1641732119"
+  },
+  {
+   "name": "Patchubun Sonata - Single",
+   "artist": "Patchubun",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/b0/75/eab075fe-8eea-eb51-e5dc-6e82e3d14163/859753485219_cover.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/patchubun-sonata-single/6846720491"
   },
   {
    "name": "Appels",
@@ -30,12 +36,6 @@
    "artist": "Weather Report",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/93/c3/a7/93c3a764-4928-56d8-0d36-c39433ced388/886444167802.jpg/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/the-essential-weather-report/690403850"
-  },
-  {
-   "name": "13.0.0.0.0",
-   "artist": "TTNG",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/37/40/af37406a-651b-31bc-2298-a30eece74756/114031.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/13-0-0-0-0/1808566516"
   }
  ]
 }

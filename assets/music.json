@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-21T15:08:21.109Z",
+ "updated": "2026-12-22T06:40:25.699Z",
  "albums": [
+  {
+   "name": "Appels",
+   "artist": "Mirai Sumino",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/bd/ab/fabdab88-cf71-1634-7dfd-6e7dfe2f498a/4595775741020.png/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/appels/6819490414"
+  },
+  {
+   "name": "The Essential Weather Report",
+   "artist": "Weather Report",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/93/c3/a7/93c3a764-4928-56d8-0d36-c39433ced388/886444167802.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/the-essential-weather-report/690403850"
+  },
+  {
+   "name": "Romantic Warrior",
+   "artist": "Return to Forever",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/93/7f/ae/mzi.yfrylqvk.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/romantic-warrior/168375057"
+  },
+  {
+   "name": "Midnight Marauders",
+   "artist": "A Tribe Called Quest",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d1/90/11/d1901153-4595-7f2f-12d2-661be9eef883/012414149022.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/midnight-marauders/265670545"
+  },
   {
    "name": "Mémoires d'une femme",
    "artist": "Myriam Barbaux-Cohen",
@@ -12,30 +36,6 @@
    "artist": "Patchubun",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/b0/75/eab075fe-8eea-eb51-e5dc-6e82e3d14163/859753485219_cover.jpg/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/patchubun-sonata-single/6846720491"
-  },
-  {
-   "name": "Appels",
-   "artist": "Mirai Sumino",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/bd/ab/fabdab88-cf71-1634-7dfd-6e7dfe2f498a/4595775741020.png/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/appels/6819490414"
-  },
-  {
-   "name": "Come to Daddy",
-   "artist": "Aphex Twin",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/0b/a5/bf0ba54c-1c9b-d812-2ccf-54d137dc81ae/ticket.qknfmwov.png/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/come-to-daddy/282478739"
-  },
-  {
-   "name": "The Vigil",
-   "artist": "Chick Corea",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/81/f4/2f/81f42fd2-f41a-23d1-4d79-ffcbf028372a/00888072346390.rgb.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/the-vigil/1443178868"
-  },
-  {
-   "name": "The Essential Weather Report",
-   "artist": "Weather Report",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/93/c3/a7/93c3a764-4928-56d8-0d36-c39433ced388/886444167802.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/the-essential-weather-report/690403850"
   }
  ]
 }

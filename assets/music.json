@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-22T06:40:25.699Z",
+ "updated": "2026-12-22T16:43:05.847Z",
  "albums": [
+  {
+   "name": "Mémoires d'une femme",
+   "artist": "Myriam Barbaux-Cohen",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/77/9a/1e/779a1ef2-a1c6-2ad2-3efc-747b5438ea5e/4260052383490.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/m%C3%A9moires-dune-femme/1641732119"
+  },
   {
    "name": "Appels",
    "artist": "Mirai Sumino",
@@ -24,12 +30,6 @@
    "artist": "A Tribe Called Quest",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d1/90/11/d1901153-4595-7f2f-12d2-661be9eef883/012414149022.jpg/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/midnight-marauders/265670545"
-  },
-  {
-   "name": "Mémoires d'une femme",
-   "artist": "Myriam Barbaux-Cohen",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/77/9a/1e/779a1ef2-a1c6-2ad2-3efc-747b5438ea5e/4260052383490.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/m%C3%A9moires-dune-femme/1641732119"
   },
   {
    "name": "Patchubun Sonata - Single",

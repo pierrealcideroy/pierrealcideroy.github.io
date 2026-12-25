@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-24T10:15:50.249Z",
+ "updated": "2026-12-25T10:25:10.762Z",
  "albums": [
+  {
+   "name": "Calypso Minor",
+   "artist": "Luiz Bonfa",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/98/d8/d0/98d8d0e9-49e9-9915-cad8-aa226e4ea225/888608332385.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/calypso-minor/833430056"
+  },
+  {
+   "name": "Monument Valley (Original Soundtrack)",
+   "artist": "Stafford Bawler, Obfusc & Grigori",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1b/58/43/1b5843c3-0df3-e3f9-58a3-51158d264fbb/5054227028885_1.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/monument-valley-original-soundtrack/887804425"
+  },
+  {
+   "name": "Ana Vidović, guitar - 75 for 75",
+   "artist": "Ana Vidović",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0e/3a/fa/0e3afa6e-bab3-72da-04e6-db0d235f2524/3850125113089.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/ana-vidovi%C4%87-guitar-75-for-75/1679914031"
+  },
+  {
+   "name": "Guitar Recital: Ana Vidovic",
+   "artist": "Ana Vidović",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a5/23/46/a523461d-e52c-4986-4f99-6340f245f17d/mzi.rcheqcnt.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/guitar-recital-ana-vidovic/198214396"
+  },
+  {
+   "name": "Mémoires d'une femme",
+   "artist": "Myriam Barbaux-Cohen",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/77/9a/1e/779a1ef2-a1c6-2ad2-3efc-747b5438ea5e/4260052383490.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/m%C3%A9moires-dune-femme/1641732119"
+  },
   {
    "name": "Ninja Tuna (Bonus Track Version)",
    "artist": "Mr. Scruff",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/61/26/94/61269409-8281-305a-7941-99b085732fae/5021392252391.png/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/ninja-tuna-bonus-track-version/416305303"
-  },
-  {
-   "name": "Aphrodite - Single",
-   "artist": "Maily",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fe/48/8a/fe488a94-7462-c34e-d470-f76698f8c7e5/artwork.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/aphrodite-single/6829084534"
-  },
-  {
-   "name": "DUMB FRIED",
-   "artist": "Elijah Ghost & kushface ☤",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/fc/15/f2fc15c1-fd89-e5b7-af8c-94394174bd33/artwork.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/dumb-fried/1814510687"
-  },
-  {
-   "name": "GRIDLOCKED",
-   "artist": "HOODMAFIA, NED NICE & No Sauce",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/65/cc/0f/65cc0fe1-9699-2483-5489-57e15b2f04a1/888284.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/gridlocked/1836392879"
-  },
-  {
-   "name": "HELLRAISED - Single",
-   "artist": "No Sauce",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/21/ab/9421abbf-fa90-6175-49ec-3abb624f4dbe/artwork.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/hellraised-single/1761069307"
-  },
-  {
-   "name": "BLISS (ACT I) - EP",
-   "artist": "No Sauce",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/89/a2/cf89a24d-d3a0-c040-9f0e-56b04d8774d5/artwork.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/bliss-act-i-ep/6768874501"
   }
  ]
 }

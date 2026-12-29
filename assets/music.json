@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-28T22:23:44.906Z",
+ "updated": "2026-12-29T17:13:59.535Z",
  "albums": [
+  {
+   "name": "MYT",
+   "artist": "Moses Yoofee Trio",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/12/10/18121060-7d18-2cd7-78bc-ce50308f4001/4066004788708_3000.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/myt/1774189345"
+  },
+  {
+   "name": "Ocean - EP",
+   "artist": "Moses Yoofee Trio",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/ae/75/b0ae757f-3b26-092a-1c1b-13b00b240b57/4066004988313_3000.jpg/300x300bb.jpg",
+   "url": "https://music.apple.com/be/album/ocean-ep/6787086853"
+  },
   {
    "name": "Ocean - Single",
    "artist": "Moses Yoofee Trio",
@@ -24,18 +36,6 @@
    "artist": "Gary Burton",
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/11/c2/9e/11c29eee-d92b-bb0c-6325-80c2bfa1618f/00011105959827.rgb.jpg/300x300bb.jpg",
    "url": "https://music.apple.com/be/album/reunion/1443758638"
-  },
-  {
-   "name": "Ocean - EP",
-   "artist": "Moses Yoofee Trio",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/ae/75/b0ae757f-3b26-092a-1c1b-13b00b240b57/4066004988313_3000.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/ocean-ep/6787086853"
-  },
-  {
-   "name": "Calypso Minor",
-   "artist": "Luiz Bonfa",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/98/d8/d0/98d8d0e9-49e9-9915-cad8-aa226e4ea225/888608332385.jpg/300x300bb.jpg",
-   "url": "https://music.apple.com/be/album/calypso-minor/833430056"
   }
  ]
 }
